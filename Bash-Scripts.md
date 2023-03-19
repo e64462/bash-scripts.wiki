@@ -1,16 +1,16 @@
 # MANAGEBACKUPS
 
-## **ABOUT**
+* ## **ABOUT**
 
 
 ***
-## DEPENDENCIES
+* ## DEPENDENCIES
 
 ***
-## INSTALLATION
+* ## INSTALLATION
 
 ***
-## CONFIGURATION
+* ## CONFIGURATION
 
 ***
-## USAGE
+* ## USAGE
