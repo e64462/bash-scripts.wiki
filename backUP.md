@@ -1,5 +1,5 @@
 ### **ABOUT**
-This program acts as a wrapper around BORG Backup by managing the 'database' of filesystem endpoints specified in `/etc/backup.txt`. managebackups will perform two primary operations on the endpoints it finds there.
+This program acts as a small wrapper around BORG Backup by managing the 'database' of filesystem endpoints specified in `/etc/backup.txt`. backUP will perform two primary operations on the endpoints it finds there.
 1. Build the full parent directory structure of the endpoint
 2. If the endpoint is a directory, then traverse it recursively
 
@@ -18,15 +18,15 @@ All commands should be run as sudo
 
 `sudo borg init --encryption=repokey-blake2 /path/to/repo`
 
-2. Place `managebackups` somewhere in your `$PATH`
+2. Place `backUP` somewhere in your `$PATH`
 
-`sudo cp /path/to/managebackups /usr/local/bin`
+`sudo cp /path/to/backUP /usr/local/bin`
 
 3. That's it, you're done.
 
 ***
 ### CONFIGURATION
-Create a config file `/etc/managebackups.conf` with your favorite editor, add three lines
+Create a config file `/etc/backUP.conf` with your favorite editor, add three lines
 > \# Passphrase for BORG_REPO
 >
 > BORG_PASSPHRASE=<password created in Step 1 Installation>
@@ -41,4 +41,4 @@ Create a config file `/etc/managebackups.conf` with your favorite editor, add th
 >
 ***
 ### USAGE
-Type `managebackups` in your shell for usage information
+Type `backUP` in your shell for usage information
