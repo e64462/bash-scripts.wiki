@@ -43,10 +43,12 @@ Create a config file `/etc/backUP.conf` with your favorite editor, add these lin
 > \# Uncomment and add an absolute path to the location you would like backUP
 > \# to create a duplicate repository of BORG_REPO, must be local, probably a second hard drive
 > \# backUP will delete any data contained in this directory!!
+>
 > \# DUPLICATE_REPO_PATH=
 >
 > \# Absolute Path to extraction directory for 'temp' folder
 > \# Defaults to your $SUDO_USER 's home directory, if not set
+>
 > \# EXTRACT_TO=
 >
 > \# System User
