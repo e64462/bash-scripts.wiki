@@ -68,9 +68,9 @@ Set the permissions and ownership
 
 `sudo touch /etc/backup.txt`
 
-`sudo chown root:root /etc/backUP.conf`
+`sudo chown root:root /etc/backUP.txt`
 
-`sudo chmod og-rwx /etc/backUP.conf`
+`sudo chmod og-rwx /etc/backUP.txt`
 ***
 ### USAGE
 Type `backUP` in your shell for usage information
