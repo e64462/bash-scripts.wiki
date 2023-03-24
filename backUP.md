@@ -29,13 +29,13 @@ All commands should be run as sudo
 Create a config file `/etc/backUP.conf` with your favorite editor, add these lines
 > \# Passphrase for BORG_REPO
 >
-> BORG_PASSPHRASE=<password created in Step 1 Installation>
+> BORG_PASSPHRASE=
 >
 > \# Absolute Path to BORG Repository
 >
-> BORG_REPO=</path/to/repo used in Step 1 Installation>
+> BORG_REPO=
 > 
-> \# Absolute Path to list of Backup Files
+> \# Absolute Path to list of Backup Files, changing this requires editing backUP
 >
 > BACKUP_DB=/etc/backup.txt
 >
@@ -61,16 +61,12 @@ Create a config file `/etc/backUP.conf` with your favorite editor, add these lin
 > \# USER=
 
 Set the permissions and ownership
-
-`sudo chown root:root /etc/backUP.conf`
-
-`sudo chmod og-rwx /etc/backUP.conf`
-
 `sudo touch /etc/backup.txt`
 
-`sudo chown root:root /etc/backUP.txt`
+`sudo chown root:root /etc/backUP.conf /etc/backup.txt`
 
-`sudo chmod og-rwx /etc/backUP.txt`
+`sudo chmod o-rwx /etc/backUP.conf /etc/backup.txt`
+
 ***
 ### USAGE
 Type `backUP` in your shell for usage information
