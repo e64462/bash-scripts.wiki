@@ -57,7 +57,9 @@ Create a config file `/etc/backUP.conf` with your favorite editor, add these lin
 > \# EXTRACT_TO=
 >
 > \# System User
+>
 > \# Defaults to $SUDO_USER
+>
 > \# USER=
 
 Change the permissions of `/etc/backUP.conf` 
