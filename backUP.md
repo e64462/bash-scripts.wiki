@@ -61,6 +61,7 @@ Create a config file `/etc/backUP.conf` with your favorite editor, add these lin
 > \# USER=
 
 Set the permissions and ownership
+
 `sudo touch /etc/backup.txt`
 
 `sudo chown root:root /etc/backUP.conf /etc/backup.txt`
