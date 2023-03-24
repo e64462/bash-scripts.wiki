@@ -56,6 +56,7 @@ Create a config file `/etc/backUP.conf` with your favorite editor, add these lin
 Change the permissions of `/etc/backUP.conf` 
 
 `sudo chown root:root /etc/backUP.conf`
+
 `sudo chmod og-rwx /etc/backUP.conf`
 ***
 ### USAGE
