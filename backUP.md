@@ -29,44 +29,44 @@ All commands should be run as sudo
 Create a config file `/etc/backUP.conf` with your favorite editor, add these lines
 > \# Passphrase for BORG_REPO
 >
-> BORG_PASSPHRASE=
+> BORG_PASSPHRASE = "passphrase"
 >
 > \# Absolute Path to BORG Repository
 >
-> BORG_REPO=
+> BORG_REPO = "repo"
 > 
 > \# Absolute Path to list of Backup Files, changing this requires editing backUP
 >
-> BACKUP_DB=/etc/backup.txt
+> BACKUP_DB = "/etc/backup.txt"
 >
 >
-> \# Uncomment and add an absolute path to the location you would like backUP 
+> \# Uncomment and add an absolute path to the location where BORG_REPO 
 >
-> \# to create a duplicate repository of BORG_REPO, must be local, probably a 
-> 
-> \# second hard drive. backUP will delete any data contained in this directory during duplication!!
+> \# should be duplicated. Currently only local paths are supported 
 >
-> \# DUPLICATE_REPO_PATH=
+> \# DUPLICATE_REPO_PATH = "path-1"
+>
+> \# DUPLICATE_REPO_PATH = "path-2"
 >
 > \# Absolute Path to extraction directory for 'temp' folder
 >
-> \# Defaults to your $SUDO_USER 's home directory, if not set
+> \# Defaults to your $SUDO_USER's home directory, if not set
 >
-> \# Can be overridden with --directory flag
+> \# Use --dest to specify any folder, but contents will be overwritten
 >
-> \# EXTRACT_TO=
+> \# EXTRACT_TO = "path"
 >
 > \# System User, defaults to $SUDO_USER
 >
-> \# USER=
+> \# USER = "some user"
 
 Set the permissions and ownership
 
 `sudo touch /etc/backup.txt`
 
-`sudo chown root:root /etc/backUP.conf /etc/backup.txt`
+`sudo chown root:root /etc/backUP.conf /etc/backup.txt $(which backUP)`
 
-`sudo chmod o-rwx /etc/backUP.conf /etc/backup.txt`
+`sudo chmod o-rwx /etc/backUP.conf /etc/backup.txt $(which backUP)`
 
 ***
 ### USAGE
