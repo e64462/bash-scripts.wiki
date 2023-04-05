@@ -18,9 +18,11 @@ All commands should be run as sudo
 
 `sudo borg init --encryption=repokey-blake2 /path/to/repo`
 
-2. Place `backUP` somewhere in your `$PATH`
+2. Move`backUP` and `args2array` to `/usr/local/bin` (you'll need to edit backUP if you choose a different folder)
 
 `sudo cp /path/to/backUP /usr/local/bin`
+
+`sudo cp /path/to/args2array /usr/local/bin`
 
 3. That's it, you're done.
 
@@ -64,9 +66,11 @@ Set the permissions and ownership
 
 `sudo touch /etc/backup.txt`
 
-`sudo chown root:root /etc/backUP.conf /etc/backup.txt $(which backUP)`
+`sudo chown root:root /etc/backUP.conf /etc/backup.txt /usr/local/bin/backUP /usr/local/bin/args2array`
 
-`sudo chmod o-rwx /etc/backUP.conf /etc/backup.txt $(which backUP)`
+`sudo chmod o-w /etc/backUP.conf /etc/backup.txt /usr/local/bin/backUP /usr/local/bin/args2array`
+
+`sudo chmod o-r /etc/backUP.conf /etc/backup.txt`
 
 ***
 ### USAGE
