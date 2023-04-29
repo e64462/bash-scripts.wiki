@@ -34,43 +34,28 @@ BORG_PASSPHRASE = "passphrase"
 
 # Absolute Path to BORG Repository
 BORG_REPO = "repo"
-```
-> 
-> \# Absolute Path to list of Backup Files, changing this requires editing backUP
->
-> BACKUP_DB = "/etc/backup.txt"
->
->
-> \# Uncomment and add an absolute path to the location where BORG_REPO 
->
-> \# should be duplicated. Currently only local paths are supported 
->
-> \# DUPLICATE_REPO_PATH = "path-1"
->
-> \# DUPLICATE_REPO_PATH = "path-2"
->
-> \# Absolute Path to extraction directory for 'temp' folder
->
-> \# Defaults to your $SUDO_USER's home directory, if not set
->
-> \# Use --dest to specify any folder, but contents will be overwritten
->
-> \# EXTRACT_TO = "path"
->
-> \# System User, defaults to $SUDO_USER
->
-> \# USER = "some user"
+
+# Absolute Path to list of Backup Files, changing this requires editing backUP
+BACKUP_DB = "/etc/backup.txt"
+
+# Absolute Path to the duplicate(s) of BORG_REPO
+# DUPLICATE_REPO_PATH = "path-1"
+# DUPLICATE_REPO_PATH = "path-2"
+
+# Absolute Path to extraction directory for 'temp' folder. Defaults to your $SUDO_USER's home directory
+# EXTRACT_TO = "path"
+
+# System User, defaults to $SUDO_USER
+# USER = "some user"
 
 Set the permissions and ownership
 
-`sudo touch /etc/backup.txt`
-
-`sudo chown root:root /etc/backUP.conf /etc/backup.txt /usr/local/bin/backUP /usr/local/bin/args2array`
-
-`sudo chmod o-w /etc/backUP.conf /etc/backup.txt /usr/local/bin/backUP /usr/local/bin/args2array`
-
-`sudo chmod o-r /etc/backUP.conf /etc/backup.txt`
-
+```
+sudo touch /etc/backup.txt
+sudo chown root:root /etc/backUP.conf /etc/backup.txt /usr/local/bin/backUP /usr/local/bin/args2array
+sudo chmod o-w /etc/backUP.conf /etc/backup.txt /usr/local/bin/backUP /usr/local/bin/args2array
+sudo chmod o-r /etc/backUP.conf /etc/backup.txt
+```
 ***
 ### USAGE
 Type `backUP` in your shell for usage information
