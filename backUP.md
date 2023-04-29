@@ -1,12 +1,12 @@
 ### **ABOUT**
 This program acts as a small wrapper around BORG Backup by managing the 'database' of filesystem endpoints specified in `/usr/local/etc/backUP/backup.txt`. backUP will process the endpoints specified there in one of two ways: 
 1. Build the full parent directory structure of the endpoint
-2. If the endpoint is a directory, then traverse it recursively
+2. If the endpoint is a directory, then also traverse it recursively
 
-Calling `backUP -b` will then use this information to create a backup of the full directory tree, preserving all permissions, leading to each endpoint specified in `backup.txt`.
+Calling `backUP -b` then uses this information to create a backup of the full directory tree, preserving all permissions, leading to each endpoint specified in `backup.txt`.
 
 ***
-### DEPENDENCIES (TESTED WITH)
+### DEPENDENCIES (DEVELOPED WITH)
 1. Ubuntu v20.04+      - The code assumes the value of `$SUDO_USER` -- so any Debian based distro might work
 2. BORG Backup v1.2.3+ - For performing the backups
 3. Bash v4+            - For associative arrays
@@ -28,14 +28,12 @@ sudo cp /path/to/args2array /usr/local/bin
 ***
 ### CONFIGURATION
 Create a config file `/etc/backUP.conf` with your favorite editor, add these lines
-> \# Passphrase for BORG_REPO
->
-> BORG_PASSPHRASE = "passphrase"
->
->
-> \# Absolute Path to BORG Repository
->
-> BORG_REPO = "repo"
+```
+# Passphrase for BORG_REPO
+BORG_PASSPHRASE = "passphrase"
+# Absolute Path to BORG Repository
+BORG_REPO = "repo"
+```
 > 
 > \# Absolute Path to list of Backup Files, changing this requires editing backUP
 >
