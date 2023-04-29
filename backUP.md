@@ -42,6 +42,18 @@ BACKUP_DB = "/etc/backup.txt"
 # DUPLICATE_REPO_PATH = "path-1"
 # DUPLICATE_REPO_PATH = "path-2"
 
+# Directory to store the log file. Logging will be disabled if unset.
+# LOGPATH = "/var/log/backUP"
+
+# Valid Levels: STOUT CRIT ERROR DEBUG TRACE
+# LOGLEVEL = "CRIT"
+
+# Uncomment to log all standard output generated to LOGPATH
+# LOGSTOUT = "false"
+
+# Uncomment to log all standard error generated to LOGPATH
+# LOGSTERR = "true"
+
 # Absolute Path to extraction directory for 'temp' folder. Defaults to your $SUDO_USER's home directory
 # EXTRACT_TO = "path"
 
