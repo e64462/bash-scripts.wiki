@@ -31,6 +31,7 @@ Create a config file `/etc/backUP.conf` with your favorite editor, add these lin
 ```
 # Passphrase for BORG_REPO
 BORG_PASSPHRASE = "passphrase"
+
 # Absolute Path to BORG Repository
 BORG_REPO = "repo"
 ```
